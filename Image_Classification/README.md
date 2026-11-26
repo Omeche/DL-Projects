@@ -118,8 +118,3 @@ Open an issue or submit a pull request.
 Let’s build better AI together! 🤝
 ```
 
-
-Let me know if you want:
-- A `requirements.txt` auto-generated
-- A deployment guide for Streamlit Cloud or Hugging Face
-
